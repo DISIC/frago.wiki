@@ -168,6 +168,30 @@ static
         └── logodark.svg
 ```
 
+### API
+
+La configuration de l’API est contenue dans le fichier `config.toml` du thème. Il existe une configuration par défaut qui peut-être surchargée en fonction de la structure de fichier. Pour la structure simplifiée, il n’y a rien à ajouter.
+
+L’idée est d’éviter de créer des pages uniquement pour avoir une URL (pour accessibility.html, quality.html et performance.html) lors du build du site (seul défaut, un export de page peut-être vide si l’audit correspondant n’existe pas ; et on perd les `pretty` url pour les exports `HTML`).
+
+Cette API permet d’obtenir des fichiers `json` de type :
+
+ * https://monurl.com/index.json
+ * https://monurl.com/audits/monprojet/index.json
+ * https://monurl.com/audits/monprojet/accessibility.json
+ * https://monurl.com/audits/monprojet/quality.json
+ * https://monurl.com/audits/monprojet/performance.json
+
+Mais aussi des affichages de pages de type :
+
+ * https://monurl.com/audits/monprojet/accessibility.html
+ * https://monurl.com/audits/monprojet/quality.html
+ * https://monurl.com/audits/monprojet/performance.html
+ * https://monurl.com/audits/monprojet/declaration.html
+ * https://monurl.com/audits/monprojet/declaration.txt
+
+**Exemple de configuration de l’API (Voir la Documentation goHugo sur les Output Format).**
+
 ## Contenus complémentaires
 
 ### Annuaire
@@ -306,4 +330,3 @@ Afficher les parcours sur la page de son choix en fonction du projet de son choi
 ```go
 {{< parcours project="amendes" >}} {{< /parcours >}}
 ```
-
