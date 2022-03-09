@@ -24,7 +24,7 @@ datafilename: etudiants // appelle le fichier nommé etudiants :: dans static/no
 ---
 ```
 
-![usertests](/images/usertests.png)
+![usertests](/DISIC/frago/raw/master//images/usertests.png)
 
 #### Personas
 
@@ -34,7 +34,7 @@ Définir des personas et les afficher sur une même page pour les partager à l�
 
 Éditer : `static/nomdelademarche/personas.json`
 
-![Personas](/images/personas.png)
+![Personas](/DISIC/frago/raw/master/images/personas.png)
 
 ### Parcours
 
@@ -42,13 +42,13 @@ Ajouter un parcours type par persona pour fournir une base visuelle à l’équi
 
 Éditer : `static/nomdelademarche/personas.json`
 
-![Parcours](/images/parcours.png)
+![Parcours](/DISIC/frago/raw/master/images/parcours.png)
 
 ### Composants
 
 ##### Scores
 
-![Scores](/images/scores.png)
+![Scores](/DISIC/frago/raw/master/images/scores.png)
 
 #### Phases
 
@@ -56,7 +56,7 @@ Nécessite d’ajouter un type de catégorie dans le `config.toml` ; et d’ajou
 
 Les contenus listés sont donc hétérogènes.
 
-![Phases](/images/phases.png)
+![Phases](/DISIC/frago/raw/master/images/phases.png)
 
 ### Shortcodes
 
@@ -97,7 +97,7 @@ Appel de la librairie *mermaid.JS*. Ajouter la syntaxe *Mermaid* dans le contenu
 {{< /mermaid >}}
 ```
 
-![graphiques](/images/diagramme.png)
+![graphiques](/DISIC/frago/raw/master/images/diagramme.png)
 
 #### Graphiques
 
@@ -120,7 +120,7 @@ Petit aide pour l’affichage de graphiques. Passer les données dans le contenu
 }
 {{< /graphic >}}
 ```
-![graphiques](/images/graphiques.png)
+![graphiques](/DISIC/frago/raw/master/images/graphiques.png)
 
 ### Personas
 
